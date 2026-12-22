@@ -1,8 +1,8 @@
 import os
 
 ENTRY = (
-    "Sorry I vanished - I read your text, composed a perfect reply "
-    "in my head, and my brain filed it under 'sent'."
+    "Sorry, I did reply - in my head, with perfect wording and timing. "
+    "My thumbs never got the memo, so my brain marked it 'sent' and moved on."
 )
 
 
