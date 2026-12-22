@@ -1,7 +1,8 @@
 import os
 
-# v1 draft: brain-marked-as-read gag; serviceable but generic.
-LINE = "Sorry, my brain marked your message as read, replied with great confidence, and then retired without telling me."
+# v2 final: telepathy/ticket twist is fresher and more specific than the
+# memory gag; the phone closing the ticket lands the excuse in one image.
+LINE = "Sorry, I replied so thoroughly in my head that my phone assumed you'd received it and closed the ticket."
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
