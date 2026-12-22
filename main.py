@@ -1,9 +1,16 @@
 import os
 
-# v2 final: telepathy/ticket twist is fresher and more specific than the
-# memory gag; the phone closing the ticket lands the excuse in one image.
-LINE = "Sorry, I replied so thoroughly in my head that my phone assumed you'd received it and closed the ticket."
+ENTRY = (
+    "Sorry I vanished - I read your text, composed a perfect reply "
+    "in my head, and my brain filed it under 'sent'."
+)
 
-os.makedirs("/output", exist_ok=True)
-with open("/output/entry.txt", "w", encoding="utf-8") as f:
-    f.write(LINE + "\n")
+
+def main():
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+        f.write(ENTRY + "\n")
+
+
+if __name__ == "__main__":
+    main()
